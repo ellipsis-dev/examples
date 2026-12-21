@@ -25,11 +25,11 @@ You choose which repositories and tools the agent can access and how much it can
 
 Ask Claude Code, Codex, or Gemini to write and test a function that redacts email addresses from logs. Each example prints a link to the [session](https://www.ellipsis.dev/docs/sessions) and streams the agent's reply to your terminal.
 
-| Coding agent | Python | TypeScript | YAML |
+| Coding agent | Python SDK | TypeScript SDK | YAML for the CLI |
 | --- | --- | --- | --- |
-| Claude Code | [main.py](sessions_start/claude_code/main.py) | [main.ts](sessions_start/claude_code/main.ts) | [main.yaml](sessions_start/claude_code/main.yaml) |
-| Codex | [main.py](sessions_start/codex/main.py) | [main.ts](sessions_start/codex/main.ts) | [main.yaml](sessions_start/codex/main.yaml) |
-| Gemini (Antigravity) | [main.py](sessions_start/gemini/main.py) | [main.ts](sessions_start/gemini/main.ts) | [main.yaml](sessions_start/gemini/main.yaml) |
+| Claude Code | [main.py](sessions_start/claude_code/main.py) | [main.ts](sessions_start/claude_code/main.ts) | [session.yaml](sessions_start/claude_code/session.yaml) |
+| Codex | [main.py](sessions_start/codex/main.py) | [main.ts](sessions_start/codex/main.ts) | [session.yaml](sessions_start/codex/session.yaml) |
+| Gemini (Antigravity) | [main.py](sessions_start/gemini/main.py) | [main.ts](sessions_start/gemini/main.ts) | [session.yaml](sessions_start/gemini/session.yaml) |
 
 **Every example is standalone.** Save one file in an empty directory outside a Git checkout. Inside a checkout, the CLI adds that repository to the session.
 
@@ -39,6 +39,6 @@ Ask Claude Code, Codex, or Gemini to write and test a function that redacts emai
 | --- | --- | --- |
 | Python 3.10+ | `python -m pip install -U ellipsis-dev` | `python main.py` |
 | TypeScript (Node.js 22.18+) | `npm install --no-save @ellipsis-dev/sdk` | `node main.ts` |
-| YAML | [Install the Ellipsis CLI 2.63.0+](https://github.com/ellipsis-dev/cli#installation) | `el -f main.yaml --watch` |
+| YAML | [Install the Ellipsis CLI 2.63.0+](https://github.com/ellipsis-dev/cli#installation) | `el -f session.yaml --watch` |
 
 Each run uses credits, has a [$1 session budget](https://www.ellipsis.dev/docs/budgets), and closes after the reply.
