@@ -1,0 +1,12 @@
+harness:
+  type: antigravity
+  model: gemini-flash
+prompt: Mask email addresses in logs. Show your code and run two tests.
+permissions:
+  github: []
+  ellipsis: []
+  internet: none
+budget:
+  session: 1
+conversation:
+  interactive: false

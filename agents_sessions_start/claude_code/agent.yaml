@@ -1,0 +1,18 @@
+# el agent create -f agent.yaml && el agent start reset-tests-claude-code-demo
+ellipsis:
+  kind: agent
+  name: reset-tests-claude-code-demo
+
+session:
+  harness:
+    type: claude_code
+    model: claude-haiku
+  prompt: Suggest three test cases for a 15-minute password reset link.
+  permissions:
+    github: []
+    ellipsis: []
+    internet: none
+  budget:
+    session: 1
+  conversation:
+    interactive: false
