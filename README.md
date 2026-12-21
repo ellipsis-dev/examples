@@ -27,18 +27,18 @@ Ask Claude Code, Codex, or Gemini to write and test a function that redacts emai
 
 | Coding agent | Python SDK | TypeScript SDK | YAML for the CLI |
 | --- | --- | --- | --- |
-| Claude Code | [main.py](sessions_start/claude_code/main.py) | [main.ts](sessions_start/claude_code/main.ts) | [session.yaml](sessions_start/claude_code/session.yaml) |
-| Codex | [main.py](sessions_start/codex/main.py) | [main.ts](sessions_start/codex/main.ts) | [session.yaml](sessions_start/codex/session.yaml) |
-| Gemini (Antigravity) | [main.py](sessions_start/gemini/main.py) | [main.ts](sessions_start/gemini/main.ts) | [session.yaml](sessions_start/gemini/session.yaml) |
+| Claude Code | [claude_code.py](sessions_start/claude_code.py) | [claude_code.ts](sessions_start/claude_code.ts) | [claude_code.yaml](sessions_start/claude_code.yaml) |
+| Codex | [codex.py](sessions_start/codex.py) | [codex.ts](sessions_start/codex.ts) | [codex.yaml](sessions_start/codex.yaml) |
+| Gemini (Antigravity) | [gemini.py](sessions_start/gemini.py) | [gemini.ts](sessions_start/gemini.ts) | [gemini.yaml](sessions_start/gemini.yaml) |
 
 **Every example is standalone.** Save one file in an empty directory outside a Git checkout. Inside a checkout, the CLI adds that repository to the session.
 
-[Create an API key](https://www.ellipsis.dev/docs/sdk/authentication), set `ELLIPSIS_API_TOKEN` in your shell, and run the commands for your file.
+[Create an API key](https://www.ellipsis.dev/docs/sdk/authentication), set `ELLIPSIS_API_TOKEN` in your shell, and run the commands for your file. Replace `claude_code` with `codex` or `gemini` as needed.
 
 | Format | Setup | Run |
 | --- | --- | --- |
-| Python 3.10+ | `python -m pip install -U ellipsis-dev` | `python main.py` |
-| TypeScript (Node.js 22.18+) | `npm install --no-save @ellipsis-dev/sdk` | `node main.ts` |
-| YAML | [Install the Ellipsis CLI 2.63.0+](https://github.com/ellipsis-dev/cli#installation) | `el -f session.yaml --watch` |
+| Python 3.10+ | `python -m pip install -U ellipsis-dev` | `python claude_code.py` |
+| TypeScript (Node.js 22.18+) | `npm install --no-save @ellipsis-dev/sdk` | `node claude_code.ts` |
+| YAML | [Install the Ellipsis CLI 2.63.0+](https://github.com/ellipsis-dev/cli#installation) | `el -f claude_code.yaml --watch` |
 
 Each run uses credits, has a [$1 session budget](https://www.ellipsis.dev/docs/budgets), and closes after the reply.
